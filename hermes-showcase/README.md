@@ -8,7 +8,7 @@
 
 ## 1. Architectural Overview
 
-**Hermes** is a self-hosted subagentic Retrieval-Augmented Generation (RAG) and long-term memory platform running on dedicated Linux hardware. Built upon **~46 months** of hands-on infrastructure, NOC network monitoring, operational integrity, and AI engineering experience (including **6 months** as **Sole architect and developer** of business AI systems at a confidential client), the platform treats operational reliability, boundary isolation, and deterministic state recovery as first-class primitives.
+**Hermes** is a self-hosted subagentic Retrieval-Augmented Generation (RAG) and long-term memory platform running on dedicated Linux hardware. Built upon **~46 months** of hands-on infrastructure, NOC network monitoring, operational integrity, and AI engineering experience (including an ongoing engagement as **Sole architect and developer** of business AI systems at a confidential client), the platform treats operational reliability, boundary isolation, and deterministic state recovery as first-class primitives.
 
 ```mermaid
 flowchart TB
