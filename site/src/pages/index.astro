@@ -64,8 +64,7 @@ const work = [
       <aside class="panel arch-panel" aria-labelledby="arch-title">
         <div class="arch-panel__head">
           <div class="arch-panel__badge">
-            <span class="live-pulse" aria-hidden="true"></span>
-            <span class="mono">LIVE TELEMETRY · HERMES HOST</span>
+            <span class="mono">ARCHITECTURE · HERMES</span>
           </div>
           <span class="mono text-xs muted">Self-Hosted RAG</span>
         </div>
@@ -308,18 +307,6 @@ const work = [
   }
   .arch-panel__head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
   .arch-panel__badge { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; color: var(--ink); letter-spacing: 0.05em; }
-  .live-pulse {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--live);
-    box-shadow: 0 0 10px var(--live);
-    animation: pulse 2s infinite ease-in-out;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.35; transform: scale(0.8); }
-  }
   .text-xs { font-size: 11px; }
 
   .arch-panel__pipeline { margin-top: 16px; display: flex; flex-direction: column; gap: 14px; }

@@ -50,7 +50,7 @@ export const metrics = [
 ] as const;
 
 export const now = {
-  updated: 'November 2026',
+  updated: 'December 2026',
   items: [
     {
       title: 'Hermes',
