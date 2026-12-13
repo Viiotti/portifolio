@@ -28,3 +28,7 @@ The site is built with modern **Astro** (`site/`) and published automatically vi
 - WCAG AA text contrast in dark and light modes
 - Respects `prefers-reduced-motion`
 - 100% compliant with F-CV-001..030 factual governance rules
+
+## License
+
+Source code: MIT, see [`LICENSE`](LICENSE). Texts, documentation and images: all rights reserved, see [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md).
