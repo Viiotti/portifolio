@@ -1,7 +1,8 @@
 # Hermes Public Showcase: Subagentic RAG Platform
 
 **Architect & Operator:** Rafael Viotti (`Senior AI Engineer (Contract)` · **Systems & Reliability Foundation**)  
-**Status:** Active Self-Hosted Production Environment (Sanitized Public Architecture Mirror)
+**Status:** Active Self-Hosted Production Environment (Sanitized Public Architecture Mirror)  
+**Runtime:** Hermes is a self-hosted RAG platform built on top of the open-source Hermes Agent runtime.  
 
 ---
 

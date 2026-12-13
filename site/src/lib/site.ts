@@ -54,7 +54,7 @@ export const now = {
   items: [
     {
       title: 'Hermes',
-      body: 'My self-hosted subagentic RAG and long-term memory platform: local embeddings, read-only MCP memory bridges, self-hosted LangFuse tracing and bounded depth-one subagents.',
+      body: 'My self-hosted subagentic RAG and long-term memory platform, built on top of the open-source Hermes Agent runtime: local embeddings, read-only MCP memory bridges, self-hosted LangFuse tracing and bounded depth-one subagents.',
     },
     {
       title: 'A retrieval benchmark',
