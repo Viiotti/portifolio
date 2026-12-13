@@ -1,6 +1,6 @@
 # Content notice
 
-The MIT License in `LICENSE` covers the **source code** of this repository: the Astro site under `site/`, the build and CI configuration, and the scripts.
+The MIT License in `LICENSE` covers the **source code files** of this repository: the Astro site under `site/`, the build and CI configuration, and the scripts. Notwithstanding the wording of that license about "documentation files", texts, documentation and images are **not** licensed under it.
 
 Everything else is © 2026 Rafael Viotti, all rights reserved:
 
