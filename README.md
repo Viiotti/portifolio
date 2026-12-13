@@ -3,7 +3,6 @@
 Personal site of Rafael Viotti, Senior AI Engineer (Infrastructure, RAG & LLMOps).
 
 **Live:** https://viiotti.github.io/portifolio/  
-**Custom Domain:** https://rafaelviotti.dev (in setup)
 
 ## Architecture & Technology Stack
 
@@ -20,7 +19,6 @@ The site is built with modern **Astro** (`site/`) and published automatically vi
 ## Deployment Pipeline (GitOps)
 
 * **GitHub Actions:** Triggered on every push to `main`. Runs `astro check`, compiles static output to `site/dist/`, executes 64 Playwright tests, and deploys directly to GitHub Pages.
-* **Cloudflare Pages:** GitOps target for `https://rafaelviotti.dev` edge deployment.
 
 ## Quality Standards
 
