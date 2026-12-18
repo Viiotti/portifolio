@@ -4,6 +4,8 @@ Personal site of Rafael Viotti, Senior AI Engineer (Infrastructure, RAG & LLMOps
 
 **Live:** https://viiotti.github.io/portifolio/  
 
+Practical, runnable synthetic demos: [Practical uses](https://github.com/Viiotti#-practical-uses-run-locally).
+
 ## Architecture & Technology Stack
 
 The site is built with modern **Astro** (`site/`) and published automatically via GitHub Actions (`.github/workflows/site.yml`).
